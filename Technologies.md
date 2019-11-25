@@ -1,0 +1,1 @@
+The game uses the HTML5 canvas tag and vanilla JS to implement the features of the game itself. Google Firebase is used on the backend to persist high scores based on time and level. 
