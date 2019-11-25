@@ -5,4 +5,5 @@ In MoscowCows, players must avoid being trampled by a herd of cows while collect
 * [MVP List](https://github.com/rose-paul/MoscowCows/wiki/MVP-List)
 * [Technologies](https://github.com/rose-paul/MoscowCows/wiki/Technologies)
 * [Implementation Timeline](https://github.com/rose-paul/MoscowCows/wiki/Implementation-Timeline)
-* [Wireframe (external link)](https://whimsical.com/Ed1cKVWAAP1EpChzB1cHrP)
+* [Wireframe](https://whimsical.com/Ed1cKVWAAP1EpChzB1cHrP)
+
