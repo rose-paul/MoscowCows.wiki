@@ -8,7 +8,7 @@
 * User must collect the entire Matryoshka doll set to beat the level.
 * If trampled, the user can restart the level. 
 
-# 3. Russian Nesting Doll <img src="https://img.icons8.com/color/48/000000/matryoshka.png"/>
+# 3. Russian Nesting Doll <img src="https://img.icons8.com/color/40/000000/matryoshka.png"/>
 * A large Matryoshka doll appears on the game field.
 * Each time the player collects the doll (runs into it), the outer doll goes away and the smaller inner doll appears elsewhere on the game field.
 * The amount of nesting increases each level.
