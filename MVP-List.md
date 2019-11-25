@@ -13,6 +13,9 @@
 * Each time the player collects the doll (runs into it), the outer doll goes away and the smaller inner doll appears elsewhere on the game field.
 * The amount of nesting increases each level.
 
+# 4. Game board controls and other buttons
+* Users can start and reset the game board.
+* Users can click a button that shows a modal with the full instructions.
 
 
 
