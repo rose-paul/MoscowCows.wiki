@@ -1,6 +1,6 @@
 # 1. Cow Herd
-* Cows of various colors (reflecting the different breeds) come across the screen in randomized directions, switch frequently and may abruptly stop.
-* The herd increases in size and speed each level. 
+* Cows of various colors (reflecting the different breeds) come across the screen.
+* The herd increases in size and speed each level. Their movement patterns also get more complicated. 
 
 # 2. User player
 * User can navigate up, down, left and right on the screen. 
